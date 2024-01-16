@@ -1,5 +1,6 @@
 # TO-DO
-* 
+* 直進性テスト
+* Arduino->Processing　温度伝達
 
 # REFERENCE
 * [モーターカーを制御しよう](https://www.artec-kk.co.jp/artecrobo/edu/pdf/text/80501.pdf)
